@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_file10_multi_output_retain",
+  "source_file": "File10.sas",
+  "source_blob_sha": "be097f2833d730465a99ac9b64e8eba31bc8f7ad",
+  "source_commit": "ecad2b0f3be82596b96e2f02f522d94078a1741f",
+  "notes": "File10 Parts A-C; sales.csv rows inlined as datalines (first 30)"
+}

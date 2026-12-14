@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_file5_where_keep_drop",
+  "source_file": "File5.sas",
+  "source_blob_sha": "51624805645bd691c583b8ee54fdf1f33d2efb23",
+  "source_commit": "ecad2b0f3be82596b96e2f02f522d94078a1741f",
+  "notes": "File5.sas copied unmodified; all data is inline in the script"
+}

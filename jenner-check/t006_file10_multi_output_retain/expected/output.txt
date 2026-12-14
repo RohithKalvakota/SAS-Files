@@ -1,0 +1,149 @@
+                                                   The Jenner System               19:28 Monday, December 14, 2026     1
+
+               First_
+               Name         Last_Name     Salary    Job_Title         Country    Birth_Date     Hire_Date
+
+               Tom          Zhou          108255    Sales Manager       AU       11/08/1973    01/06/1993
+               Wilson       Dawes          87975    Sales Manager       AU       22/01/1953    01/01/1978
+               Irenie       Elvish         26600    Sales Rep. II       AU       02/08/1948    01/01/1978
+               Christina    Ngan           27475    Sales Rep. II       AU       27/07/1958    01/07/1982
+               Kimiko       Hotstone       26190    Sales Rep. I        AU       28/09/1968    01/10/1989
+               Lucian       Daymond        26480    Sales Rep. I        AU       13/05/1963    01/03/1983
+               Fong         Hofmeister     32040    Sales Rep. IV       AU       06/12/1958    01/03/1983
+               Satyakam     Denny          26780    Sales Rep. II       AU       20/09/1992    01/08/2010
+               Sharryn      Clarkson       28100    Sales Rep. II       AU       04/01/1983    01/11/2002
+               Monica       Kletschkus     30890    Sales Rep. IV       AU       14/07/1990    01/11/2010
+               Alvin        Roebuck        30070    Sales Rep. III      AU       22/11/1968    01/10/1989
+               Kevin        Lyon           26955    Sales Rep. I        AU       14/12/1988    01/05/2010
+               Marinus      Surawski       26910    Sales Rep. I        AU       25/09/1983    01/01/2007
+               Fancine      Kaiser         28525    Sales Rep. III      AU       05/04/1953    01/10/1982
+               Petrea       Soltau         27440    Sales Rep. II       AU       22/04/1990    01/10/2010
+               Sian         Shannan        28015    Sales Rep. II       AU       06/06/1953    01/01/1978
+               Alexei       Platts         32490    Sales Rep. IV       AU       26/01/1973    01/10/2001
+               Atul         Leyden         26605    Sales Rep. I        AU       16/09/1983    01/02/2007
+               Marina       Iyengar        29715    Sales Rep. III      AU       12/03/1983    01/03/2010
+               Shani        Duckett        25795    Sales Rep. I        AU       11/07/1983    01/07/2010
+               Fang         Wilson         26810    Sales Rep. II       AU       18/08/1990    01/09/2010
+               Michael      Minas          26970    Sales Rep. I        AU       03/08/1992    01/10/2010
+               Amanda       Liebman        27465    Sales Rep. II       AU       12/03/1992    01/05/2010
+               Vincent      Eastley        29695    Sales Rep. III      AU       14/06/1990    01/07/2010
+               Phu          Sloey          26790    Sales Rep. II       AU       17/05/1963    01/10/1986
+               Viney        Barbis         30265    Sales Rep. III      AU       07/03/1990    01/10/2010
+               Sandy        Aisbitt        26060    Sales Rep. II       AU       22/01/1968    01/06/1989
+               Wendall      Cederlund      25985    Sales Rep. I        AU       02/10/1963    01/08/1984
+               Skev         Rusli          26580    Sales Rep. II       AU       19/01/1992    01/10/2010
+               Michael      Zubak          28480    Sales Rep. III      AU       13/09/1953    01/06/1982
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     2
+
+                                   Stock       Date     Open      Close    stockprice
+
+                                    IBM     01DEC05     82.96     82.20        $82.96
+                                    IBM     01NOV05     81.71     79.79       $164.67
+                                    IBM     03OCT05     80.29     78.99       $244.96
+                                    IBM     01SEP05     76.84     78.67       $321.80
+                                    IBM     01AUG05     78.38     78.29       $400.18
+                                    IBM     01JUL05     75.30     76.92       $475.48
+                                    IBM     01JUN05     71.66     72.68       $547.14
+                                    IBM     02MAY05     71.05     71.71       $618.19
+                                    IBM     01APR05     75.03     73.35       $693.22
+                                    IBM     01MAR05     70.77     71.34       $763.99
+                                    IBM     01FEB05     69.07     70.76       $833.06
+                                    IBM     03JAN05     68.26     68.80       $901.32
+                                    IBM     01DEC04     65.02     65.10       $966.34
+                                    IBM     01NOV04     64.15     65.08     $1,030.49
+                                    IBM     01OCT04     64.88     65.17     $1,095.37
+                                    IBM     01SEP04     62.09     63.06     $1,157.46
+                                    IBM     02AUG04     63.08     61.93     $1,220.54
+                                    IBM     01JUL04     64.00     62.62     $1,284.54
+                                    IBM     01JUN04     60.35     60.87     $1,344.89
+                                    IBM     03MAY04     61.08     60.49     $1,405.97
+                                    IBM     01APR04     58.05     58.89     $1,464.02
+                                    IBM     01MAR04     57.21     58.36     $1,521.23
+                                    IBM     02FEB04     57.30     56.94     $1,578.53
+                                    IBM     02JAN04     53.41     54.23     $1,631.94
+                                    IBM     01DEC03     54.70     53.78     $1,686.64
+                                    IBM     03NOV03     53.59     53.50     $1,740.23
+                                    IBM     01OCT03     53.29     53.67     $1,793.52
+                                    IBM     02SEP03     51.73     50.74     $1,845.25
+                                    IBM     01AUG03     51.36     50.79     $1,896.61
+                                    IBM     01JUL03     49.82     49.21     $1,946.43
+                                    IBM     02JUN03     49.25     48.69     $1,995.68
+                                    IBM     01MAY03     48.16     49.08     $2,043.84
+                                    IBM     01APR03     46.81     46.53     $2,090.65
+                                    IBM     03MAR03     46.44     47.33     $2,137.09
+                                    IBM     03FEB03     46.52     45.51     $2,183.61
+                                    IBM     02JAN03     45.28     44.47     $2,228.89
+                                    IBM     02DEC02     44.70     43.98     $2,273.59
+                                    IBM     01NOV02     41.55     42.27     $2,315.14
+                                    IBM     01OCT02     42.17     42.87     $2,357.31
+                                    IBM     03SEP02     41.06     41.80     $2,398.37
+                                    IBM     01AUG02     42.59     41.59     $2,440.96
+                                    IBM     01JUL02     43.81     43.08     $2,484.77
+                                    IBM     03JUN02     44.92     44.18     $2,529.69
+                                    IBM     01MAY02     42.01     42.97     $2,571.70
+                                    IBM     01APR02     46.08     45.08     $2,617.78
+                                    IBM     01MAR02     43.13     43.38     $2,660.91
+                                    IBM     01FEB02     44.25     44.11     $2,705.16
+                                    IBM     02JAN02     46.78     46.81     $2,751.94
+                                    IBM     03DEC01     45.69     44.95     $2,797.63
+                                    IBM     01NOV01     46.23     46.33     $2,843.86
+                                    IBM     01OCT01     46.62     46.44     $2,890.48
+                                    IBM     04SEP01     48.45     47.54     $2,938.93
+                                    IBM     01AUG01     48.01     48.58     $2,986.94
+                                    IBM     02JUL01     47.67     48.71     $3,034.61
+                                    IBM     01JUN01     51.34     50.30     $3,085.95
+                                    IBM     01MAY01     48.94     50.03     $3,134.89
+                                    IBM     02APR01     49.18     49.24     $3,184.07
+                                    IBM     01MAR01     51.36     50.55     $3,235.43
+                                    IBM     01FEB01     52.37     52.57     $3,287.80
+                                    IBM     02JAN01     51.73     52.45     $3,339.53
+                                    IBM     01DEC00     53.45     53.20     $3,392.98
+                                    IBM     01NOV00     52.95     52.10     $3,445.93
+                                    IBM     02OCT00     54.38     53.38     $3,500.31
+                                    IBM     01SEP00     56.60     55.90     $3,556.91
+                                    IBM     01AUG00     53.99     53.82     $3,610.90
+                                    IBM     03JUL00     57.33     56.68     $3,668.23
+                                    IBM     01JUN00     55.65     56.43     $3,723.88
+                                    IBM     01MAY00     56.08     55.80     $3,779.96
+                                    IBM     03APR00     56.69     56.23     $3,836.65
+                                    IBM     01MAR00     57.90     56.55     $3,894.55
+                                    IBM     01FEB00     57.02     57.56     $3,951.57
+                                    IBM     03JAN00     57.51     57.63     $4,009.08
+                                    IBM     01DEC99     60.50     60.70     $4,069.58
+                                    IBM     01NOV99     61.57     61.17     $4,131.15
+                                    IBM     01OCT99     61.29     60.53     $4,192.44
+                                    IBM     01SEP99     60.34     60.50     $4,252.78
+                                    IBM     02AUG99     65.02     64.23     $4,317.80
+                                    IBM     01JUL99     62.54     63.40     $4,380.34
+                                    IBM     01JUN99     61.16     62.64     $4,441.50
+                                    IBM     03MAY99     61.69     61.89     $4,503.19
+                                    IBM     01APR99    120.05    117.40     $4,623.24
+                                    IBM     01MAR99    124.11    121.48     $4,747.35
+                                    IBM     01FEB99    116.92    116.64     $4,864.27
+                                    IBM     04JAN99    116.12    118.10     $4,980.39
+                                    IBM     01DEC98    117.59    115.62     $5,097.98
+                                    IBM     02NOV98    115.37    113.40     $5,213.35
+                                    IBM     01OCT98    111.29    111.16     $5,324.64
+                                    IBM     01SEP98    106.09    107.20     $5,430.73
+                                    IBM     03AUG98    102.35    103.98     $5,533.08
+                                    IBM     01JUL98    103.60    105.06     $5,636.68
+                                    IBM     01JUN98     99.02    101.46     $5,735.70
+                                    IBM     01MAY98    104.06    102.46     $5,839.76
+                                    IBM     01APR98    101.18     99.38     $5,940.94
+                                    IBM     02MAR98     99.86     99.10     $6,040.80
+                                    IBM     02FEB98     95.14     97.32     $6,135.94
+                                    IBM     02JAN98     92.60     93.94     $6,228.54
+                                    IBM     01DEC97     90.99     91.52     $6,319.53
+                                    IBM     03NOV97     92.23     90.22     $6,411.76
+                                    IBM     01OCT97     90.77     89.28     $6,502.53
+                                    IBM     02SEP97     91.58     89.88     $6,594.11
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     3
+
+              Stock       Date     Open     High     Low    Close     Volume       AdjClose    stockprice
+
+               IBM     02SEP97    91.58    95.79    87.9    89.88    15057500        $44.94     $6,594.11
+

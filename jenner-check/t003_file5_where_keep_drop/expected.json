@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-14T19:28:31.749580Z",
+  "_captured_run_id": "r_90ad6d53448042978e233693e37bb539",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SALE has 10 observations and 9 variables.",
+    "NOTE: The data set WORK.SALESUBSET has 2 observations and 9 variables.",
+    "NOTE: The data set WORK.SALESUBSET has 1 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

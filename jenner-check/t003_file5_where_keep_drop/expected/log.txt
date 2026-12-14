@@ -1,0 +1,260 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Part A;
+5
+6          data sale;
+7          input EmployeeID FName $ LName $ Gender $ JobTitle $ Country $ Birthdate ddmmyy8. Salary Hiredate ddmmyy8.;
+8          datalines;
+19         ;
+20
+
+NOTE: The data set WORK.SALE has 10 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21         data salesubset;
+22         set work.sale;
+23         where Country = "AUS" and JobTitle contains "Rep";
+24         run;
+
+NOTE: There were 2 observations read from the data set WORK.SALE.
+      WHERE (Country='AUS') and (JobTitle contains 'Rep');
+NOTE: The data set WORK.SALESUBSET has 2 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25
+26         proc print data = salesubset noobs;
+27         format Birthdate date9. Hiredate date9.;
+28         run;
+
+NOTE: There were 2 observations read from the data set WORK.SALESUBSET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         *Part B;
+31
+32         data salesubset;
+33         set work.sale;
+34         Bonus = Salary * 0.10;
+35         where Country = "AUS" and JobTitle contains "Rep" and Hiredate < '01JAN2000'd;
+36         run;
+
+NOTE: There were 1 observations read from the data set WORK.SALE.
+      WHERE (Country='AUS') and (JobTitle contains 'Rep') and (Hiredate<'01JAN2000'D);
+NOTE: The data set WORK.SALESUBSET has 1 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+37
+38         proc print data = salesubset noobs;
+39         format Birthdate date9. Hiredate date9.;
+40         run;
+
+NOTE: There were 1 observations read from the data set WORK.SALESUBSET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         *Part C Subpart 1;
+43
+44         data salesubset;
+45         set work.sale;
+46         Bonus = Salary * 0.10;
+47         where Country = "AUS" and JobTitle contains "Rep" and Hiredate < '01JAN2000'd;
+48         drop EmployeeID Gender Country Birthdate;
+49         run;
+
+NOTE: There were 1 observations read from the data set WORK.SALE.
+      WHERE (Country='AUS') and (JobTitle contains 'Rep') and (Hiredate<'01JAN2000'D);
+NOTE: The data set WORK.SALESUBSET has 1 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+50
+51         proc print data = salesubset noobs;
+52         format Hiredate date9.;
+53         run;
+
+NOTE: There were 1 observations read from the data set WORK.SALESUBSET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+54
+55         *Part C Subpart 2;
+56
+57         data salesubset;
+58         set work.sale;
+59         Bonus = Salary * 0.10;
+60         where Country = "AUS" and JobTitle contains "Rep" and Hiredate < '01JAN2000'd;
+61         keep FName LName Salary JobTitle Hiredate Bonus;
+62         run;
+
+NOTE: There were 1 observations read from the data set WORK.SALE.
+      WHERE (Country='AUS') and (JobTitle contains 'Rep') and (Hiredate<'01JAN2000'D);
+NOTE: The data set WORK.SALESUBSET has 1 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+63
+64         proc print data = salesubset noobs;
+65         format Hiredate date9.;
+66         run;
+
+NOTE: There were 1 observations read from the data set WORK.SALESUBSET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68         *Part C Subpart 3;
+69
+70         data salesubset;
+71         set work.sale;
+72         Bonus = Salary * 0.10;
+73         where Hiredate < '01APR2020'd;
+74         run;
+
+NOTE: There were 7 observations read from the data set WORK.SALE.
+      WHERE Hiredate<'01APR2020'D;
+NOTE: The data set WORK.SALESUBSET has 7 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+75
+76         proc print data = salesubset noobs;
+77         format Birthdate date9. Hiredate date9.;
+78         run;
+
+NOTE: There were 7 observations read from the data set WORK.SALESUBSET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+79
+80         *Part D Subpart 1;
+81
+82         data StockDemo;
+83         set SASHELP.stocks;
+84         Facevalue = Open * 0.10;
+85         drop High Low Volume;
+86         run;
+
+NOTE: There were 100 observations read from the data set SASHELP.STOCKS.
+NOTE: The data set WORK.STOCKDEMO has 100 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+87
+88         proc print data = StockDemo noobs;
+89         run;
+
+NOTE: There were 100 observations read from the data set WORK.STOCKDEMO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         *Part D Subpart 2;
+92
+93         data StockDemo;
+94         set SASHELP.stocks;
+95         Facevalue = Open * 0.10;
+96         keep Stock Volume Facevalue;
+97         run;
+
+NOTE: There were 100 observations read from the data set SASHELP.STOCKS.
+NOTE: The data set WORK.STOCKDEMO has 100 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+98
+99         proc print data = StockDemo noobs;
+100        run;
+
+NOTE: There were 100 observations read from the data set WORK.STOCKDEMO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        *Part D Subpart 3;
+103
+104        data StockDemo;
+105        set SASHELP.stocks;
+106        Facevalue = Open * 0.10;
+107        format Stock $2.;
+108        run;
+
+NOTE: There were 100 observations read from the data set SASHELP.STOCKS.
+NOTE: The data set WORK.STOCKDEMO has 100 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+109
+110        proc print data = StockDemo noobs;
+111        run;
+
+NOTE: There were 100 observations read from the data set WORK.STOCKDEMO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112
+113        *Part D Subpart 4;
+114
+115        data StockDemo;
+116        set SASHELP.stocks;
+117        Facevalue = Open * 0.10;
+118        format Open Dollar8.2 Facevalue Dollar8.2;
+119        run;
+
+NOTE: There were 100 observations read from the data set SASHELP.STOCKS.
+NOTE: The data set WORK.STOCKDEMO has 100 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+120
+121        proc print data = StockDemo noobs;
+122        run;
+
+NOTE: There were 100 observations read from the data set WORK.STOCKDEMO.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

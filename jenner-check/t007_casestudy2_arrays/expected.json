@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-14T19:28:31.755672Z",
+  "_captured_run_id": "r_57ee303b338c4fc1b0babbfb2b2f5959",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DEMO has 4 observations and 5 variables.",
+    "NOTE: The data set WORK.PERCENT has 4 observations and 10 variables.",
+    "NOTE: The data set WORK.COMPARE has 4 observations and 9 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

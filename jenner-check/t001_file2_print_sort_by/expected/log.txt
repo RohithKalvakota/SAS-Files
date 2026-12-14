@@ -1,0 +1,129 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Part A;
+5
+6          data sales;
+7          input EmployeeID FName $ LName $ Gender $ JobTitle $ Country $ Birthdate ddmmyy10. Salary Hiredate ddmmyy10.;
+8          datalines;
+19         ;
+20
+
+NOTE: The data set WORK.SALES has 10 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21         proc print data = sales noobs;
+22         format Birthdate date9. Hiredate date9.;
+23         run;
+
+NOTE: There were 10 observations read from the data set WORK.SALES.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25         *Part B Subpart 1;
+26
+27         proc print data=sales noobs;
+28         format Birthdate DATE9. Hiredate DATE9.;
+29         where country IN ('India','Canada');
+30         run;
+
+NOTE: There were 4 observations read from the data set WORK.SALES.
+      WHERE country in ('India', 'Canada');
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31
+32         *Part B Subpart 2;
+33
+34         proc print data=sales noobs;
+35         format Birthdate DATE9. Hiredate DATE9.;
+36         where JobTitle like '%Rep%';
+37         run;
+
+NOTE: There were 3 observations read from the data set WORK.SALES.
+      WHERE JobTitle like '%Rep%';
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         *Part B Subpart 3;
+40
+41         proc print data=sales noobs;
+42         format Birthdate DATE9. Hiredate DATE9.;
+43         where (Salary>50000 and Salary<100000);
+44         run;
+
+NOTE: There were 4 observations read from the data set WORK.SALES.
+      WHERE (Salary>50000 and Salary<100000);
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45
+46         *Part C;
+47
+48         proc sort data=sales out=sortsales;
+49         by country;
+50         run;
+NOTE: There were 10 observations read from the data set WORK.SALES.
+NOTE: The data set WORK.SORTSALES has 10 observations and 9 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+51
+52         proc print data=sortsales noobs;
+53         format birthDate DATE9. hireDate DATE9.;
+54         run;
+
+NOTE: There were 10 observations read from the data set WORK.SORTSALES.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+55
+56         *Part D;
+57
+58         proc sort data=sales out=sortsales;
+59         by Country descending Salary;
+60         run;
+NOTE: There were 10 observations read from the data set WORK.SALES.
+NOTE: The data set WORK.SORTSALES has 10 observations and 9 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62         title1 'Employee Salary Report by Country';
+63         footnote 'Confidential';
+64
+65         proc print data=sortsales noobs;
+66         format Birthdate DATE9. Hiredate DATE9.;
+67         sum Salary;
+68         by Country;
+69         run;
+
+NOTE: There were 10 observations read from the data set WORK.SORTSALES.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+70
+71         title;
+72         footnote;
