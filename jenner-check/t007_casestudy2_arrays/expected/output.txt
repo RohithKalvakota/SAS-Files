@@ -1,0 +1,21 @@
+                                                   The Jenner System               19:28 Monday, December 14, 2026     1
+
+                                   Employee_
+                                       ID         Pct1      Pct2      Pct3      Pct4
+
+                                      100         27%       27%       24%       22%
+                                      200         14%       21%       29%       36%
+                                      300         14%       21%       29%       36%
+                                      400         22%       17%       28%       33%
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     2
+
+                             Employee_
+                                 ID       qtr1    qtr2    Diff1    Diff2    Diff3    Diff4
+
+                                100        50      50       40       30       25       25
+                                200        20      30       10       10       20       35
+                                300        20      30       10       10       20       35
+                                400        40      30       30       10       30       45
+

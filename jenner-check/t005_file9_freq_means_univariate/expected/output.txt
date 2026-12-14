@@ -1,0 +1,660 @@
+                                                   The Jenner System               19:28 Monday, December 14, 2026     1
+
+Employee
+   ID       Fname        Lname         Gender    Salary    JobTitle                    Country    BirthDate     HireDate
+
+ 120101     Patrick      Lu              M       163040    Director                      AU       18AUG1980    01JUL2007
+ 120104     Kareen       Billington      F        46230    Administration Manager        au       11MAY1958    01JAN1985
+ 120105     Liz          Povey           F        27110    Secretary I                   AU       21DEC1978    01MAY2003
+ 120106     John         Hornsey         M            .    Office Assistant II           AU       23DEC1948    01JAN1978
+ 120107     Sherie       Sheedy          F        30475    Office Assistant III          AU       01FEB1982    21JAN1957
+ 120108     Gladys       Gromek          F        27660    Warehouse Assistant II        AU       23FEB1988    01AUG2010
+ 120108     Gabriele     Baker           F        26495    Warehouse Assistant I         AU       15DEC1990    01OCT2010
+ 120110     Dennis       Entwisle        M        28615    Warehouse Assistant III       AU       20NOV1953    01NOV1983
+ 120111     Ubaldo       Spillane        M        26895    Security Guard II             AU       23JUL1953            .
+ 120112     Ellis        Glattback       F        26550                                  AU       17FEB1973    01JUL1994
+ 120113     Riu          Horsey          F        26870    Security Guard II             AU       10MAY1948    01JAN1978
+ 120114     Jeannette    Buddery         G        31285    Security Manager              AU       08FEB1948    01JAN1978
+ 120115     Hugh         Nichollas       M         2650    Service Assistant I           AU       08MAY1988    01AUG2009
+      .     Austen       Ralston         M        29250    Service Assistant II          AU       13JUN1963    01FEB1984
+ 120117     Bill         Mccleary        M        31670    Cabinet Maker III             AU       11SEP1968    01APR1990
+ 120118     Darshi       Hartshorn       M        28090    Cabinet Maker II              AU       03JUN1963    01JUL1988
+ 120119     Lal          Elleman         M        30255    Electrician IV                AU       21DEC1973    01JAN2002
+ 120120     Krishna      Peiris          F        27645    Electrician II                AU       05MAY1948    01JAN1978
+ 120190     Ivor         Czernezkyi      M        24100    Trainee                       AU       05DEC1988    01NOV2008
+ 120191     Jannene      Graham-Row      F         2401    Trainee                       AU       17JAN1963    01JAN2007
+ 120192     Anthony      Nichollas       M        26185    Trainee                       AU       08MAY1988    01JUN2009
+ 120193     Russell      Streit          M        24515    Trainee                       AU       06DEC1988    01SEP2009
+ 120194     Reece        Harwood         M        25985    Trainee                       AU       23SEP1988    01FEB2009
+ 120195     Jina         Fiocca          F        24990    Trainee                       AU       25DEC1988    01JUL2010
+ 120196     Merle        Hieds           F        24025    Trainee                       AU       31JAN1988    01JAN2007
+ 120197     Kerrin       Dillin          F        25580    Trainee                       AU       08AUG1958    01JAN2007
+ 120259     Anthony      Miller          M       433800    Chief Executive Officer       US       25JAN1968    01SEP1993
+ 120260     Christine    Fletcher        F       207885    Chief Marketing Officer       US       02DEC1968    01NOV1988
+ 120262     Max          Crown           M       268455    Chief Financial Officer       US       21OCT1973    01SEP1992
+ 120263     Bobby        Cleverley       M        42605    Financial Analyst III         US       10FEB1968    01OCT1987
+ 120264     Latonya      Croome          F        37510    Financial Analyst II          US       23JAN1988    01DEC2010
+ 120265     Wanda        Branly          F        51950    Auditor III                   US       04OCT1948    01JAN1978
+ 120266     Bao          Krafve          F        31750    Secretary IV                  US       01JUL1973    01APR1993
+ 120267     Belanda      Rink            F        28585    Secretary III                 US       02JUN1990    01FEB2007
+ 120268     Jacques      Villeneuve      M        76105    Senior Strategist             US       01SEP1978    01MAY2001
+ 120269     Shrimatee    Kagolanu        F        52540    Strategist II                 US       27SEP1948    01JAN1978
+ 120270     Grezegorz    Nuss            M        48435    Concession Director           US       25MAR1958    01JAN1978
+ 120271     Kenisha      Winge           F        43635    Concession Manager            US       06AUG1968    01SEP1990
+ 120272     Febin        Flow            M        34390    Concession Consultant II      US       15MAR1948    01JAN1978
+ 120273     Doris        Antonini        F        28455    Concession Assistant III      US       07JUN1990    01MAR2010
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                              Country    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              AU               25       62.50            25        62.50
+                              US               14       35.00            39        97.50
+                              au                1        2.50            40       100.00
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     3
+
+                                                   The FREQ Procedure
+
+                                               Table of Country by Gender
+
+                                      Country     Gender
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |F       |G       |M       |  Total
+                                      ---------+--------+--------+--------+
+                                      AU       |     11 |      1 |     13 |     25
+                                               |  27.50 |   2.50 |  32.50 |  62.50
+                                               |  44.00 |   4.00 |  52.00 |
+                                               |  55.00 | 100.00 |  68.42 |
+                                      ---------+--------+--------+--------+
+                                      US       |      8 |      0 |      6 |     14
+                                               |  20.00 |   0.00 |  15.00 |  35.00
+                                               |  57.14 |   0.00 |  42.86 |
+                                               |  40.00 |   0.00 |  31.58 |
+                                      ---------+--------+--------+--------+
+                                      au       |      1 |      0 |      0 |      1
+                                               |   2.50 |   0.00 |   0.00 |   2.50
+                                               | 100.00 |   0.00 |   0.00 |
+                                               |   5.00 |   0.00 |   0.00 |
+                                      ---------+--------+--------+--------+
+                                      Total          20        1       19       40
+                                                  50.00     2.50    47.50   100.00
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     4
+
+                                                   The FREQ Procedure
+
+                                            Country    Frequency     Percent
+                                            --------------------------------
+                                            AU               25       62.50
+                                            US               14       35.00
+                                            au                1        2.50
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     5
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative
+                                           Country    Frequency     Frequency
+                                           ----------------------------------
+                                           AU               25            25
+                                           US               14            39
+                                           au                1            40
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     6
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+                                    Missing   Nonmissing
+Variable                 Levels      Levels       Levels
+--------------------------------------------------------
+EmployeeID                   39           1           38
+Fname                        39           0           39
+Lname                        39           0           39
+Gender                        3           0            3
+Salary                       40           1           39
+JobTitle                     32           1           31
+Country                       3           0            3
+BirthDate                    39           0           39
+HireDate                     31           1           30
+
+
+                                                                   Cumulative    Cumulative
+                            EmployeeID    Frequency     Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                                120101           1        2.56             1         2.56
+                                120104           1        2.56             2         5.13
+                                120105           1        2.56             3         7.69
+                                120106           1        2.56             4        10.26
+                                120107           1        2.56             5        12.82
+                                120108           2        5.13             7        17.95
+                                120110           1        2.56             8        20.51
+                                120111           1        2.56             9        23.08
+                                120112           1        2.56            10        25.64
+                                120113           1        2.56            11        28.21
+                                120114           1        2.56            12        30.77
+                                120115           1        2.56            13        33.33
+                                120117           1        2.56            14        35.90
+                                120118           1        2.56            15        38.46
+                                120119           1        2.56            16        41.03
+                                120120           1        2.56            17        43.59
+                                120190           1        2.56            18        46.15
+                                120191           1        2.56            19        48.72
+                                120192           1        2.56            20        51.28
+                                120193           1        2.56            21        53.85
+                                120194           1        2.56            22        56.41
+                                120195           1        2.56            23        58.97
+                                120196           1        2.56            24        61.54
+                                120197           1        2.56            25        64.10
+                                120259           1        2.56            26        66.67
+                                120260           1        2.56            27        69.23
+                                120262           1        2.56            28        71.79
+                                120263           1        2.56            29        74.36
+                                120264           1        2.56            30        76.92
+                                120265           1        2.56            31        79.49
+                                120266           1        2.56            32        82.05
+                                120267           1        2.56            33        84.62
+                                120268           1        2.56            34        87.18
+                                120269           1        2.56            35        89.74
+                                120270           1        2.56            36        92.31
+                                120271           1        2.56            37        94.87
+                                120272           1        2.56            38        97.44
+                                120273           1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                                   Cumulative    Cumulative
+                             Fname        Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             Anthony             2        5.00             2         5.00
+                             Austen              1        2.50             3         7.50
+                             Bao                 1        2.50             4        10.00
+                             Belanda             1        2.50             5        12.50
+                             Bill                1        2.50             6        15.00
+                             Bobby               1        2.50             7        17.50
+                             Christine           1        2.50             8        20.00
+                             Darshi              1        2.50             9        22.50
+                             Dennis              1        2.50            10        25.00
+                             Doris               1        2.50            11        27.50
+                             Ellis               1        2.50            12        30.00
+                             Febin               1        2.50            13        32.50
+                             Gabriele            1        2.50            14        35.00
+                             Gladys              1        2.50            15        37.50
+                             Grezegorz           1        2.50            16        40.00
+                             Hugh                1        2.50            17        42.50
+                             Ivor                1        2.50            18        45.00
+                             Jacques             1        2.50            19        47.50
+                             Jannene             1        2.50            20        50.00
+                             Jeannette           1        2.50            21        52.50
+                             Jina                1        2.50            22        55.00
+                             John                1        2.50            23        57.50
+                             Kareen              1        2.50            24        60.00
+                             Kenisha             1        2.50            25        62.50
+                             Kerrin              1        2.50            26        65.00
+                             Krishna             1        2.50            27        67.50
+                             Lal                 1        2.50            28        70.00
+                             Latonya             1        2.50            29        72.50
+                             Liz                 1        2.50            30        75.00
+                             Max                 1        2.50            31        77.50
+                             Merle               1        2.50            32        80.00
+                             Patrick             1        2.50            33        82.50
+                             Reece               1        2.50            34        85.00
+                             Riu                 1        2.50            35        87.50
+                             Russell             1        2.50            36        90.00
+                             Sherie              1        2.50            37        92.50
+                             Shrimatee           1        2.50            38        95.00
+                             Ubaldo              1        2.50            39        97.50
+                             Wanda               1        2.50            40       100.00
+
+                                                                   Cumulative    Cumulative
+                            Lname         Frequency     Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            Antonini             1        2.50             1         2.50
+                            Baker                1        2.50             2         5.00
+                            Billington           1        2.50             3         7.50
+                            Branly               1        2.50             4        10.00
+                            Buddery              1        2.50             5        12.50
+                            Cleverley            1        2.50             6        15.00
+                            Croome               1        2.50             7        17.50
+                            Crown                1        2.50             8        20.00
+                            Czernezkyi           1        2.50             9        22.50
+                            Dillin               1        2.50            10        25.00
+                            Elleman              1        2.50            11        27.50
+                            Entwisle             1        2.50            12        30.00
+                            Fiocca               1        2.50            13        32.50
+                            Fletcher             1        2.50            14        35.00
+                            Flow                 1        2.50            15        37.50
+                            Glattback            1        2.50            16        40.00
+                            Graham-Row           1        2.50            17        42.50
+                            Gromek               1        2.50            18        45.00
+                            Hartshorn            1        2.50            19        47.50
+                            Harwood              1        2.50            20        50.00
+                            Hieds                1        2.50            21        52.50
+                            Hornsey              1        2.50            22        55.00
+                            Horsey               1        2.50            23        57.50
+                            Kagolanu             1        2.50            24        60.00
+                            Krafve               1        2.50            25        62.50
+                            Lu                   1        2.50            26        65.00
+                            Mccleary             1        2.50            27        67.50
+                            Miller               1        2.50            28        70.00
+                            Nichollas            2        5.00            30        75.00
+                            Nuss                 1        2.50            31        77.50
+                            Peiris               1        2.50            32        80.00
+                            Povey                1        2.50            33        82.50
+                            Ralston              1        2.50            34        85.00
+                            Rink                 1        2.50            35        87.50
+                            Sheedy               1        2.50            36        90.00
+                            Spillane             1        2.50            37        92.50
+                            Streit               1        2.50            38        95.00
+                            Villeneuve           1        2.50            39        97.50
+                            Winge                1        2.50            40       100.00
+
+                                                                 Cumulative    Cumulative
+                              Gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              F               20       50.00            20        50.00
+                              G                1        2.50            21        52.50
+                              M               19       47.50            40       100.00
+
+                                                                 Cumulative    Cumulative
+                              Salary    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                2401           1        2.56             1         2.56
+                                2650           1        2.56             2         5.13
+                               24025           1        2.56             3         7.69
+                               24100           1        2.56             4        10.26
+                               24515           1        2.56             5        12.82
+                               24990           1        2.56             6        15.38
+                               25580           1        2.56             7        17.95
+                               25985           1        2.56             8        20.51
+                               26185           1        2.56             9        23.08
+                               26495           1        2.56            10        25.64
+                               26550           1        2.56            11        28.21
+                               26870           1        2.56            12        30.77
+                               26895           1        2.56            13        33.33
+                               27110           1        2.56            14        35.90
+                               27645           1        2.56            15        38.46
+                               27660           1        2.56            16        41.03
+                               28090           1        2.56            17        43.59
+                               28455           1        2.56            18        46.15
+                               28585           1        2.56            19        48.72
+                               28615           1        2.56            20        51.28
+                               29250           1        2.56            21        53.85
+                               30255           1        2.56            22        56.41
+                               30475           1        2.56            23        58.97
+                               31285           1        2.56            24        61.54
+                               31670           1        2.56            25        64.10
+                               31750           1        2.56            26        66.67
+                               34390           1        2.56            27        69.23
+                               37510           1        2.56            28        71.79
+                               42605           1        2.56            29        74.36
+                               43635           1        2.56            30        76.92
+                               46230           1        2.56            31        79.49
+                               48435           1        2.56            32        82.05
+                               51950           1        2.56            33        84.62
+                               52540           1        2.56            34        87.18
+                               76105           1        2.56            35        89.74
+                              163040           1        2.56            36        92.31
+                              207885           1        2.56            37        94.87
+                              268455           1        2.56            38        97.44
+                              433800           1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                                          Cumulative    Cumulative
+                     JobTitle                    Frequency     Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Administration Manager             1        2.56             1         2.56
+                     Auditor III                        1        2.56             2         5.13
+                     Cabinet Maker II                   1        2.56             3         7.69
+                     Cabinet Maker III                  1        2.56             4        10.26
+                     Chief Executive Officer            1        2.56             5        12.82
+                     Chief Financial Officer            1        2.56             6        15.38
+                     Chief Marketing Officer            1        2.56             7        17.95
+                     Concession Assistant III           1        2.56             8        20.51
+                     Concession Consultant II           1        2.56             9        23.08
+                     Concession Director                1        2.56            10        25.64
+                     Concession Manager                 1        2.56            11        28.21
+                     Director                           1        2.56            12        30.77
+                     Electrician II                     1        2.56            13        33.33
+                     Electrician IV                     1        2.56            14        35.90
+                     Financial Analyst II               1        2.56            15        38.46
+                     Financial Analyst III              1        2.56            16        41.03
+                     Office Assistant II                1        2.56            17        43.59
+                     Office Assistant III               1        2.56            18        46.15
+                     Secretary I                        1        2.56            19        48.72
+                     Secretary III                      1        2.56            20        51.28
+                     Secretary IV                       1        2.56            21        53.85
+                     Security Guard II                  2        5.13            23        58.97
+                     Security Manager                   1        2.56            24        61.54
+                     Senior Strategist                  1        2.56            25        64.10
+                     Service Assistant I                1        2.56            26        66.67
+                     Service Assistant II               1        2.56            27        69.23
+                     Strategist II                      1        2.56            28        71.79
+                     Trainee                            8       20.51            36        92.31
+                     Warehouse Assistant I              1        2.56            37        94.87
+                     Warehouse Assistant II             1        2.56            38        97.44
+                     Warehouse Assistant III            1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                                  Cumulative    Cumulative
+                              Country    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              AU               25       62.50            25        62.50
+                              US               14       35.00            39        97.50
+                              au                1        2.50            40       100.00
+
+                                                                   Cumulative    Cumulative
+                             BirthDate    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                                 -4345           1        2.50             1         2.50
+                                 -4309           1        2.50             2         5.00
+                                 -4258           1        2.50             3         7.50
+                                 -4253           1        2.50             4        10.00
+                                 -4113           1        2.50             5        12.50
+                                 -4106           1        2.50             6        15.00
+                                 -4026           1        2.50             7        17.50
+                                 -2353           1        2.50             8        20.00
+                                 -2233           1        2.50             9        22.50
+                                  -647           1        2.50            10        25.00
+                                  -600           1        2.50            11        27.50
+                                  -511           1        2.50            12        30.00
+                                  1112           1        2.50            13        32.50
+                                  1249           1        2.50            14        35.00
+                                  1259           1        2.50            15        37.50
+                                  2946           1        2.50            16        40.00
+                                  2962           1        2.50            17        42.50
+                                  3140           1        2.50            18        45.00
+                                  3176           1        2.50            19        47.50
+                                  3258           1        2.50            20        50.00
+                                  4796           1        2.50            21        52.50
+                                  4930           1        2.50            22        55.00
+                                  5042           1        2.50            23        57.50
+                                  5103           1        2.50            24        60.00
+                                  6818           1        2.50            25        62.50
+                                  6929           1        2.50            26        65.00
+                                  7535           1        2.50            27        67.50
+                                  8067           1        2.50            28        70.00
+                                 10249           1        2.50            29        72.50
+                                 10257           1        2.50            30        75.00
+                                 10280           1        2.50            31        77.50
+                                 10355           2        5.00            33        82.50
+                                 10493           1        2.50            34        85.00
+                                 10566           1        2.50            35        87.50
+                                 10567           1        2.50            36        90.00
+                                 10586           1        2.50            37        92.50
+                                 11110           1        2.50            38        95.00
+                                 11115           1        2.50            39        97.50
+                                 11306           1        2.50            40       100.00
+
+                                                                  Cumulative    Cumulative
+                             HireDate    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                                -1075           1        2.56             1         2.56
+                                 6575           8       20.51             9        23.08
+                                 8705           1        2.56            10        25.64
+                                 8797           1        2.56            11        28.21
+                                 9132           1        2.56            12        30.77
+                                10135           1        2.56            13        33.33
+                                10409           1        2.56            14        35.90
+                                10532           1        2.56            15        38.46
+                                11048           1        2.56            16        41.03
+                                11201           1        2.56            17        43.59
+                                11932           1        2.56            18        46.15
+                                12144           1        2.56            19        48.72
+                                12297           1        2.56            20        51.28
+                                12600           1        2.56            21        53.85
+                                15096           1        2.56            22        56.41
+                                15341           1        2.56            23        58.97
+                                15826           1        2.56            24        61.54
+                                17167           3        7.69            27        69.23
+                                17198           1        2.56            28        71.79
+                                17348           1        2.56            29        74.36
+                                17837           1        2.56            30        76.92
+                                17929           1        2.56            31        79.49
+                                18049           1        2.56            32        82.05
+                                18110           1        2.56            33        84.62
+                                18141           1        2.56            34        87.18
+                                18322           1        2.56            35        89.74
+                                18444           1        2.56            36        92.31
+                                18475           1        2.56            37        94.87
+                                18536           1        2.56            38        97.44
+                                18597           1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                                          Cumulative    Cumulative
+                     JobTitle                    Frequency     Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Trainee                            8       20.51             8        20.51
+                     Security Guard II                  2        5.13            10        25.64
+                     Administration Manager             1        2.56            11        28.21
+                     Auditor III                        1        2.56            12        30.77
+                     Cabinet Maker II                   1        2.56            13        33.33
+                     Cabinet Maker III                  1        2.56            14        35.90
+                     Chief Executive Officer            1        2.56            15        38.46
+                     Chief Financial Officer            1        2.56            16        41.03
+                     Chief Marketing Officer            1        2.56            17        43.59
+                     Concession Assistant III           1        2.56            18        46.15
+                     Concession Consultant II           1        2.56            19        48.72
+                     Concession Director                1        2.56            20        51.28
+                     Concession Manager                 1        2.56            21        53.85
+                     Director                           1        2.56            22        56.41
+                     Electrician II                     1        2.56            23        58.97
+                     Electrician IV                     1        2.56            24        61.54
+                     Financial Analyst II               1        2.56            25        64.10
+                     Financial Analyst III              1        2.56            26        66.67
+                     Office Assistant II                1        2.56            27        69.23
+                     Office Assistant III               1        2.56            28        71.79
+                     Secretary I                        1        2.56            29        74.36
+                     Secretary III                      1        2.56            30        76.92
+                     Secretary IV                       1        2.56            31        79.49
+                     Security Manager                   1        2.56            32        82.05
+                     Senior Strategist                  1        2.56            33        84.62
+                     Service Assistant I                1        2.56            34        87.18
+                     Service Assistant II               1        2.56            35        89.74
+                     Strategist II                      1        2.56            36        92.31
+                     Warehouse Assistant I              1        2.56            37        94.87
+                     Warehouse Assistant II             1        2.56            38        97.44
+                     Warehouse Assistant III            1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     8
+
+                                                   The FREQ Procedure
+
+                                                                          Cumulative    Cumulative
+                     JobTitle                    Frequency     Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Director                           1        2.56             1         2.56
+                     Administration Manager             1        2.56             2         5.13
+                     Secretary I                        1        2.56             3         7.69
+                     Office Assistant II                1        2.56             4        10.26
+                     Office Assistant III               1        2.56             5        12.82
+                     Warehouse Assistant II             1        2.56             6        15.38
+                     Warehouse Assistant I              1        2.56             7        17.95
+                     Warehouse Assistant III            1        2.56             8        20.51
+                     Security Guard II                  2        5.13            10        25.64
+                     Security Manager                   1        2.56            11        28.21
+                     Service Assistant I                1        2.56            12        30.77
+                     Service Assistant II               1        2.56            13        33.33
+                     Cabinet Maker III                  1        2.56            14        35.90
+                     Cabinet Maker II                   1        2.56            15        38.46
+                     Electrician IV                     1        2.56            16        41.03
+                     Electrician II                     1        2.56            17        43.59
+                     Trainee                            8       20.51            25        64.10
+                     Chief Executive Officer            1        2.56            26        66.67
+                     Chief Marketing Officer            1        2.56            27        69.23
+                     Chief Financial Officer            1        2.56            28        71.79
+                     Financial Analyst III              1        2.56            29        74.36
+                     Financial Analyst II               1        2.56            30        76.92
+                     Auditor III                        1        2.56            31        79.49
+                     Secretary IV                       1        2.56            32        82.05
+                     Secretary III                      1        2.56            33        84.62
+                     Senior Strategist                  1        2.56            34        87.18
+                     Strategist II                      1        2.56            35        89.74
+                     Concession Director                1        2.56            36        92.31
+                     Concession Manager                 1        2.56            37        94.87
+                     Concession Consultant II           1        2.56            38        97.44
+                     Concession Assistant III           1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     9
+
+                                                   The FREQ Procedure
+
+                                                                          Cumulative    Cumulative
+                     JobTitle                    Frequency     Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Administration Manager             1        2.56             1         2.56
+                     Auditor III                        1        2.56             2         5.13
+                     Cabinet Maker II                   1        2.56             3         7.69
+                     Cabinet Maker III                  1        2.56             4        10.26
+                     Chief Executive Officer            1        2.56             5        12.82
+                     Chief Financial Officer            1        2.56             6        15.38
+                     Chief Marketing Officer            1        2.56             7        17.95
+                     Concession Assistant III           1        2.56             8        20.51
+                     Concession Consultant II           1        2.56             9        23.08
+                     Concession Director                1        2.56            10        25.64
+                     Concession Manager                 1        2.56            11        28.21
+                     Director                           1        2.56            12        30.77
+                     Electrician II                     1        2.56            13        33.33
+                     Electrician IV                     1        2.56            14        35.90
+                     Financial Analyst II               1        2.56            15        38.46
+                     Financial Analyst III              1        2.56            16        41.03
+                     Office Assistant II                1        2.56            17        43.59
+                     Office Assistant III               1        2.56            18        46.15
+                     Secretary I                        1        2.56            19        48.72
+                     Secretary III                      1        2.56            20        51.28
+                     Secretary IV                       1        2.56            21        53.85
+                     Security Guard II                  2        5.13            23        58.97
+                     Security Manager                   1        2.56            24        61.54
+                     Senior Strategist                  1        2.56            25        64.10
+                     Service Assistant I                1        2.56            26        66.67
+                     Service Assistant II               1        2.56            27        69.23
+                     Strategist II                      1        2.56            28        71.79
+                     Trainee                            8       20.51            36        92.31
+                     Warehouse Assistant I              1        2.56            37        94.87
+                     Warehouse Assistant II             1        2.56            38        97.44
+                     Warehouse Assistant III            1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026    10
+
+                                                   The FREQ Procedure
+
+                                                                          Cumulative    Cumulative
+                     JobTitle                    Frequency     Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Administration Manager             1        2.56             1         2.56
+                     Auditor III                        1        2.56             2         5.13
+                     Cabinet Maker II                   1        2.56             3         7.69
+                     Cabinet Maker III                  1        2.56             4        10.26
+                     Chief Executive Officer            1        2.56             5        12.82
+                     Chief Financial Officer            1        2.56             6        15.38
+                     Chief Marketing Officer            1        2.56             7        17.95
+                     Concession Assistant III           1        2.56             8        20.51
+                     Concession Consultant II           1        2.56             9        23.08
+                     Concession Director                1        2.56            10        25.64
+                     Concession Manager                 1        2.56            11        28.21
+                     Director                           1        2.56            12        30.77
+                     Electrician II                     1        2.56            13        33.33
+                     Electrician IV                     1        2.56            14        35.90
+                     Financial Analyst II               1        2.56            15        38.46
+                     Financial Analyst III              1        2.56            16        41.03
+                     Office Assistant II                1        2.56            17        43.59
+                     Office Assistant III               1        2.56            18        46.15
+                     Secretary I                        1        2.56            19        48.72
+                     Secretary III                      1        2.56            20        51.28
+                     Secretary IV                       1        2.56            21        53.85
+                     Security Guard II                  2        5.13            23        58.97
+                     Security Manager                   1        2.56            24        61.54
+                     Senior Strategist                  1        2.56            25        64.10
+                     Service Assistant I                1        2.56            26        66.67
+                     Service Assistant II               1        2.56            27        69.23
+                     Strategist II                      1        2.56            28        71.79
+                     Trainee                            8       20.51            36        92.31
+                     Warehouse Assistant I              1        2.56            37        94.87
+                     Warehouse Assistant II             1        2.56            38        97.44
+                     Warehouse Assistant III            1        2.56            39       100.00
+
+                                                 Frequency Missing = 1
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026    11
+
+                                                   The FREQ Procedure
+
+                                               Table of Country by Gender
+
+                                      Country     Gender
+
+                                      Frequency|F       |G       |M       |  Total
+                                      ---------+--------+--------+--------+
+                                      AU       |     11 |      1 |     13 |     25
+                                      ---------+--------+--------+--------+
+                                      US       |      8 |      0 |      6 |     14
+                                      ---------+--------+--------+--------+
+                                      au       |      1 |      0 |      0 |      1
+                                      ---------+--------+--------+--------+
+                                      Total          20        1       19       40
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026    12
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : Salary
+
+                                                     N
+                              Country    Gender    Obs              Mean               Sum
+                              ------------------------------------------------------------
+                              AU         F          11     24527.3636364    269801.0000000
+
+                                         G           1     31285.0000000     31285.0000000
+
+                                         M          13     36770.8333333    441250.0000000
+
+                              US         F           8     60288.7500000    482310.0000000
+
+                                         M           6    150631.6666667    903790.0000000
+
+                              au         F           1     46230.0000000     46230.0000000
+                              ------------------------------------------------------------
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026    13
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Salary
+
+
+                                                  Extreme Observations
+ 
+                                        -----Lowest----        -----Highest----
+ 
+                                         Value      Obs          Value      Obs
+
+                                          2401       20          76105       35
+                                          2650       13         163040        1
+                                         24025       25         207885       28
+                                         24100       19         268455       29
+                                         24515       22         433800       27
+

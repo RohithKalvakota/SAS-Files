@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-14T19:28:31.751203Z",
+  "_captured_run_id": "r_20339e8867334b97b91d580d9779690e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.EMP1 has 5 observations and 6 variables.",
+    "NOTE: The data set WORK.EMP2 has 5 observations and 6 variables.",
+    "NOTE: The data set WORK.EMPC1 has 10 observations and 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

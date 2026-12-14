@@ -1,0 +1,45 @@
+                                                   The Jenner System               19:28 Monday, December 14, 2026     1
+
+                            Employee
+                               ID       Fname      Lname      Gender    JobTitle    Country
+
+                                1       Suraj      Joshi        M       Manager       IND
+                                2       John       Doe          M       Manager       ENG
+                                3       Lucy       James        F       SalesRep      DEN
+                                4       Mark       Robin        M       SalesMan      AUS
+                                5       Reena      Joshi        F       SalesRep      AUS
+                                6       Clark      Donald       M       Manager       CNA
+                                7       Tom        Mark         M       SalesMan      USA
+                                8       Ryleigh    Matthew      F       SalesRep      AUS
+                                9       John       Cho          M       Manager       JPN
+                               10       David      Johnson      M       SalesMan      RSA
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     2
+
+                             Employee
+                                ID       Fname      Lname      Gender    JobTitle    Region
+
+                                 1       Suraj      Joshi        M       Manager      IND
+                                 2       John       Doe          M       Manager      ENG
+                                 3       Lucy       James        F       SalesRep     DEN
+                                 4       Mark       Robin        M       SalesMan     AUS
+                                 5       Reena      Joshi        F       SalesRep     AUS
+                                 6       Clark      Donald       M       Manager      CNA
+                                 7       Tom        Mark         M       SalesMan     USA
+                                 8       Ryleigh    Matthew      F       SalesRep     AUS
+                                 9       John       Cho          M       Manager      JPN
+                                10       David      Johnson      M       SalesMan     RSA
+
+
+                                                   The Jenner System               19:28 Monday, December 14, 2026     3
+
+                                  Fname      Gender     EmpID    Type    Phone
+
+                                  Dorothy      F       121152    Work    +917854925634
+                                  Dorothy      F       121152    Home    +911254388594
+                                  Dorothy      F       121152    Cell    +915268648953
+                                  Laura        F       121151    Home    +914526325547
+                                  John         M       121150    Home    +912535645867
+                                  John         M       121150    Work    +918956243569
+

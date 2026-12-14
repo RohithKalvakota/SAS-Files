@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_file4_formats",
+  "source_file": "File4.sas",
+  "source_blob_sha": "a374e6223480c82019bb1f1efd41b094888f8380",
+  "source_commit": "ecad2b0f3be82596b96e2f02f522d94078a1741f",
+  "notes": "File4.sas copied unmodified; all data is inline in the script"
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-14T19:28:31.747630Z",
+  "_captured_run_id": "r_473edad27a5a455192975e988e211b11",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.PAYROLL has 10 observations and 10 variables.",
+    "NOTE: There were 10 observations read from the data set WORK.PAYROLL.",
+    "NOTE: There were 100 observations read from the data set SASHELP.STOCKS."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

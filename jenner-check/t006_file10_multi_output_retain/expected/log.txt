@@ -1,0 +1,112 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Part A;
+5
+6          data usa(keep = Employee_Id First_Name Last_Name Country Gender) australia(drop= Employee_Id Gender) other;
+7          infile datalines dlm=',';
+8          input Employee_Id First_Name:$15. Last_Name:$18. Gender:$1. Salary Job_Title:$20. Country:$2. Birth_Date:DATE9. Hire_Date:mmddyy10.;
+9          if country= "AU" then output australia;
+10         else if country = "US" then output usa;
+11         datalines;
+42         ;
+43         run;
+
+NOTE: The data set WORK.USA has 0 observations and 5 variables.
+NOTE: The data set WORK.AUSTRALIA has 30 observations and 7 variables.
+NOTE: The data set WORK.OTHER has 0 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45         proc print data= usa noobs;
+46         run;
+NOTE: No observations in data set WORK.USA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47
+48         proc print data =australia noobs;
+49         format Birth_Date ddmmyy10. Hire_Date ddmmyy10.;
+50         run;
+
+NOTE: There were 30 observations read from the data set WORK.AUSTRALIA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+51
+52         *Part B;
+53
+54         data stockaccumulate(keep= stock date open stockprice close);
+55         set sashelp.stocks;
+56         retain stockprice 0;
+57         stockprice=open+stockprice;
+58         run;
+
+NOTE: There were 100 observations read from the data set SASHELP.STOCKS.
+NOTE: The data set WORK.STOCKACCUMULATE has 100 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+59
+60         proc print data = stockaccumulate noobs;
+61         format stockprice DOLLAR10.2;
+62         run;
+
+NOTE: There were 100 observations read from the data set WORK.STOCKACCUMULATE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+63
+64         *Part C;
+65
+66         proc sort data =sashelp.stocks
+67         out=StockSort;
+68         by stock;
+69         run;
+NOTE: There were 100 observations read from the data set SASHELP.STOCKS.
+NOTE: The data set WORK.STOCKSORT has 100 observations and 8 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+70
+71         data DataStockWise;
+72         set StockSort;
+73         by stock;
+74         retain stockprice;
+75         if first.stock then stockprice=0;
+76         stockprice=stockprice+open;
+77         if last.stock;
+78         run;
+
+NOTE: There were 100 observations read from the data set WORK.STOCKSORT.
+NOTE: The data set WORK.DATASTOCKWISE has 1 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+79
+80         proc print data=DataStockWise noobs;
+81         format stockprice DOLLAR10.2;
+82         run;
+
+NOTE: There were 1 observations read from the data set WORK.DATASTOCKWISE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

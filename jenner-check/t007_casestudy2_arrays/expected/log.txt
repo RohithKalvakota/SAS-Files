@@ -1,0 +1,77 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Business Scenario 3;
+5
+6          data demo;
+7          input Employee_ID qtr1 qtr2 qtr3 qtr4;
+8          datalines;
+13         ;
+14         run;
+
+NOTE: The data set WORK.DEMO has 4 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         data percent(drop=i);
+17            set demo;
+18            array contrib{4} qtr1-qtr4;
+19            array Pct{4};
+20            Total=sum(of contrib{*});
+21            do i=1 to 4;
+22               pct{i}=contrib{i}/Total;
+23            end;
+24         run;
+
+NOTE: There were 4 observations read from the data set WORK.DEMO.
+NOTE: The data set WORK.PERCENT has 4 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25         proc print data=percent noobs;
+26            var Employee_ID Pct1-Pct4;
+27            format Pct1-Pct4 percent6.;
+28         run;
+
+NOTE: There were 4 observations read from the data set WORK.PERCENT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         *Business Scenario 4;
+31
+32         data compare(drop=i);
+33            set demo;
+34            array contrib{4} Qtr1-Qtr4;
+35            array Diff{4};
+36            array goal{4} _temporary_ (10,20,20,15);
+37            do i=1 to 4;
+38               diff{i}=(contrib{i}-goal{i});
+39            end;
+40         run;
+
+NOTE: There were 4 observations read from the data set WORK.DEMO.
+NOTE: The data set WORK.COMPARE has 4 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41         proc print data=compare noobs;
+42            var Employee_ID Qtr1-Qtr2 Diff1-Diff4;
+43         run;
+
+NOTE: There were 4 observations read from the data set WORK.COMPARE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

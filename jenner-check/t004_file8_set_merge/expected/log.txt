@@ -1,0 +1,173 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          *Part 1;
+5
+6          data emp1;
+7          input EmployeeID Fname $ Lname $ Gender $ JobTitle $ Country $;
+8          datalines;
+14         ;
+15
+
+NOTE: The data set WORK.EMP1 has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         data emp2;
+17         input EmployeeID Fname $ Lname $ Gender $ JobTitle $ Country $;
+18         datalines;
+24         ;
+25
+
+NOTE: The data set WORK.EMP2 has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26         data empc1;
+27         set emp1 emp2;
+28         run;
+
+NOTE: There were 5 observations read from the data set WORK.EMP1.
+NOTE: There were 5 observations read from the data set WORK.EMP2.
+NOTE: The data set WORK.EMPC1 has 10 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+29
+30         proc print data = empc1 noobs;
+31         run;
+
+NOTE: There were 10 observations read from the data set WORK.EMPC1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         *Part 2;
+34
+35         data emp3;
+36         input EmployeeID Fname $ Lname $ Gender $ JobTitle $ Region $;
+37         datalines;
+43         ;
+44
+
+NOTE: The data set WORK.EMP3 has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         data emp4;
+46         input EmployeeID Fname $ Lname $ Gender $ JobTitle $ Country $;
+47         datalines;
+53         ;
+54
+
+NOTE: The data set WORK.EMP4 has 5 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+55         data empc2;
+56         set emp3 emp4 (rename=(Country=Region));
+57         run;
+
+NOTE: There were 5 observations read from the data set WORK.EMP3.
+NOTE: There were 5 observations read from the data set WORK.EMP4.
+NOTE: The data set WORK.EMPC2 has 10 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+58
+59         proc print data = empc2 noobs;
+60         run;
+
+NOTE: There were 10 observations read from the data set WORK.EMPC2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62         *Part 3;
+63
+64         data empsau;
+65         input Fname $ Gender $ EmpID ;
+66         datalines;
+70         ;
+71
+
+NOTE: The data set WORK.EMPSAU has 3 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+72         data phones;
+73         input EmpID Type $ Phone $16.;
+74         datalines;
+81         ;
+82
+
+NOTE: The data set WORK.PHONES has 6 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83         proc sort data = empsau;
+84         by descending EmpID;
+85         run;
+NOTE: There were 3 observations read from the data set WORK.EMPSAU.
+NOTE: The data set WORK.EMPSAU has 3 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+86
+87         proc sort data = phones;
+88         by descending EmpID;
+89         run;
+NOTE: There were 6 observations read from the data set WORK.PHONES.
+NOTE: The data set WORK.PHONES has 6 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         data mergeset;
+92         merge empsau phones;
+93         by descending EmpID;
+94         run;
+
+NOTE: There were 3 observations read from the data set WORK.EMPSAU.
+NOTE: There were 6 observations read from the data set WORK.PHONES.
+NOTE: The data set WORK.MERGESET has 6 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+95
+96         proc print data=mergeset noobs;
+97         run;
+
+NOTE: There were 6 observations read from the data set WORK.MERGESET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
